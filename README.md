@@ -26,6 +26,8 @@ Rust · Tauri 2 · React 19 · TypeScript · SQLite · libp2p · llama.cpp · Py
 
 ## Coming to Google Play: SetOne
 
+<img src="assets/setone-today.png" alt="SetOne Today screen: water tracker with a bottle filling to 18%, drink history, and sleep check-in" width="260" align="right">
+
 A day planner for Android and iOS that puts meals, classes, tasks, workouts and study reviews on one timeline. Photograph a meal and it estimates calories and macros for you to confirm. Co-built with a friend, and I designed its "Ink & Highlighter" interface.
 
 - **Works without a connection.** SQLite on the phone is the source of truth, so every core flow works offline and survives a restart.
@@ -37,6 +39,8 @@ A day planner for Android and iOS that puts meals, classes, tasks, workouts and 
 React Native · Expo · TypeScript · SQLite · Zustand · Supabase (Auth, Postgres, Edge Functions) · Zod
 
 *Private repository until launch.*
+
+<br clear="right">
 
 ---
 
