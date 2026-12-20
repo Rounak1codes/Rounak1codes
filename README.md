@@ -1,6 +1,6 @@
 ## Hi, I'm Rounak
 
-Full-stack and UI/UX developer, in my third year of college. I design interfaces and build the product behind them: mobile, web, desktop and the data layer underneath.
+Full-stack and UI/UX developer. I design interfaces and build the product behind them: mobile, web, desktop and the data layer underneath.
 
 **Open to internships.** Reach me at [wicked1codes@gmail.com](mailto:wicked1codes@gmail.com).
 
