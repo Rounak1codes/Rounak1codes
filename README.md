@@ -33,12 +33,14 @@ A day planner for Android and iOS that puts meals, classes, tasks, workouts and 
 - **Works without a connection.** SQLite on the phone is the source of truth, so every core flow works offline and survives a restart.
 - **Sync that can retry safely.** Each change and its outbox entry are written in one transaction with a stable operation ID, so a retried upload never duplicates data.
 - **A scheduler you can predict.** Flexible tasks fill the gaps around fixed classes and pinned blocks in a deterministic order, and anything that can't fit before its deadline shows why.
+- **Fits different routines.** Students, gym-goers, athletes and professionals each get their own starting set of tools, and can switch tools on or off later.
+- **Short setup with a calorie plan.** For adults, height, weight, age, activity and goal become daily calorie and macro targets they can edit.
 - **Bring-your-own AI.** Users choose Gemini, Grok or OpenAI with their own key. Keys stay in the phone's secure storage, and AI output is validated with Zod before anything is saved.
-- **Built for release.** Email and Google sign-in, guided onboarding, in-app account deletion, a published privacy policy, and automated tests for the scheduling and sync rules.
+- **Built for release.** Email and Google sign-in, guided onboarding, in-app account deletion, a [published privacy policy](https://rounak1codes.github.io/setone-privacy/privacy/), and automated tests for the scheduling and sync rules.
 
 React Native · Expo · TypeScript · SQLite · Zustand · Supabase (Auth, Postgres, Edge Functions) · Zod
 
-*Private repository until launch.*
+*Private repository (`Rounak1codes/setone`) until launch.*
 
 <br clear="right">
 
