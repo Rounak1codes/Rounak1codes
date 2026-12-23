@@ -1,6 +1,6 @@
 ## Hi, I'm Rounak
 
-Full-stack and UI/UX developer. I design interfaces and build the product behind them — mobile, web, desktop and the data layer underneath. I care about offline-first architecture, clean database isolation, and honest documentation backed by tests.
+CSBS @ BMSIT, Bengaluru · Android, Python, Rust · I ship products end to end: Full-stack and UI/UX developer. I design interfaces and build the product behind them — mobile, web, desktop and the data layer underneath. I care about offline-first architecture, clean database isolation, and honest documentation backed by tests.
 
 **Open to internships.** Reach me at [wicked1codes@gmail.com](mailto:wicked1codes@gmail.com).
 
